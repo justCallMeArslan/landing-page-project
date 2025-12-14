@@ -16,7 +16,7 @@ body {
     margin: 0 750px;
 }
 
-.header{
+.header {
     font-size: 24px;
     color: #F9FAF8;
 }
@@ -73,10 +73,11 @@ h1 {
     padding: 0 150px;
 }
 
-h2{
-    padding: 40px;
+h2 {
+    padding: 30px;
     margin: 0;
     text-align: center;
+    font-size: 36px;
 }
 
 .about button {
@@ -86,7 +87,7 @@ h2{
     border-radius: 8px;
     padding: 5px 18px;
     margin: 0;
-    
+
 }
 
 .mainPictures {
@@ -104,13 +105,104 @@ h2{
     border: 2px solid #3882F6;
 }
 
-.text {
+.subtext {
     max-width: 100px;
-    font-size: 13px;
+    font-size: 10px;
     margin-top: 3px;
+    text-align: center;
 }
 
 .mainContent {
     background-color: #F9FAF8;
     margin: 0 750px;
+    padding: 0 150px 50px 150px;
+}
+
+.textBox {
+    display: flex;
+    background-color: #E5E7EB;
+    height: 300px;
+    margin: 0 750px;
+    flex-direction: column;
+    justify-content: center;
+    flex: 1 1 300px;
+}
+
+.thorQoute {
+    font-size: 24px;
+    font-weight: 300;
+    color: #1f2937;
+    font-style: italic;
+    padding: 0 190px;
+}
+
+.thorSign {
+    text-align: end;
+    padding: 0 220px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.callToAction {
+    background-color: #F9FAF8;
+    margin: 0 750px;
+    height: 270px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 150px;
+
+}
+
+h3,
+p {
+    padding: 0;
+    margin: 0;
+}
+
+.formCTA {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    justify-content: space-between;
+    padding: 30px 90px;
+    background-color: #3882F6;
+    height: 50px;
+    border-radius: 8px;
+
+
+}
+
+.formCTA button {
+    display: flex;
+    background-color: #3882F6;
+    border: 1px solid #F9FAF8;
+    color: #F9FAF8;
+    border-radius: 8px;
+    padding: 5px 18px;
+}
+
+.textCTA h3 {
+    color: #F9FAF8;
+    font-size: 18px;
+}
+
+.textCTA p {
+    color: #F9FAF8;
+    font-size: 12px;
+}
+
+.footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 750px;
+    padding: 25px 150px;
+    background-color: #1f2937;
+    
+}
+
+footer {
+    color: #E5E7EB;
+    font-size: 13px;
 }
